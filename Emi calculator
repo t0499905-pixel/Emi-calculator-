@@ -1,0 +1,16 @@
+# Program to calculate EMI
+
+# Taking input from user
+P = float(input("Enter the principal loan amount (₹): "))
+annual_rate = float(input("Enter the annual interest rate (%): "))
+years = int(input("Enter the loan tenure in years: "))
+
+# Calculating Monthly Interest Rate and Total Months
+R = annual_rate / (12 * 100)  # monthly interest rate
+N = years * 12  # number of months
+
+# EMI Calculation
+EMI = (P * R * (1 + R) ** N) / ((1 + R) ** N - 1)
+
+# Displaying result
+print(f"\nYour Monthly EMI will be: ₹{EMI:.2f}")
